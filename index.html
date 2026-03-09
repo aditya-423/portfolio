@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aditya Yash Raj - Software Engineer Portfolio" />
+  <title>Aditya Yash Raj | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <header class="topbar">
+    <div class="brand">AYR</div>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-small" href="Aditya_CV_Tech.pdf" target="_blank" rel="noopener">Resume</a>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <div class="hero-layout">
+        <div>
+          <p class="tag">Software Engineer | DeFi & AI Systems</p>
+          <h1>Aditya Yash Raj</h1>
+          <p class="lead">
+            I build scalable blockchain infrastructure and AI-driven products for on-chain execution, yield optimization, and
+            high-performance trading workflows.
+          </p>
+          <div class="cta-row">
+            <a class="btn" href="#contact">Get In Touch</a>
+            <a class="btn btn-ghost" href="Aditya_CV_Tech.pdf" target="_blank" rel="noopener">Download Resume</a>
+          </div>
+        </div>
+        <aside class="photo-card">
+          <img class="photo-slot" src="my_photo.jpg" alt="Portrait of Aditya Yash Raj" />
+        </aside>
+      </div>
+      <ul class="meta-grid">
+        <li><span>Location</span><strong>India</strong></li>
+        <li><span>Current Role</span><strong>Software Engineer @ Sperax</strong></li>
+        <li><span>Education</span><strong>IIT Kharagpur (B.Tech, MnC)</strong></li>
+        <li><span>Graduation</span><strong>2025</strong></li>
+      </ul>
+    </section>
+
+    <section id="experience" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Career</p>
+        <h2>Experience</h2>
+      </div>
+
+      <article class="card timeline">
+        <div class="timeline-top">
+          <h3>Software Engineer · Sperax</h3>
+          <p>May 2025 - Present</p>
+        </div>
+        <p class="role-summary">
+          Building scalable, data-driven blockchain systems and AI-powered optimization products for on-chain capital
+          efficiency.
+        </p>
+        <ul>
+          <li>Building <strong>Zyra AI</strong>, a natural-language DeFi assistant that executes blockchain transactions from chat prompts.</li>
+          <li>Developed backend with TypeScript, Node.js, LangGraph, and Sei MCP servers for reliable on-chain execution.</li>
+          <li>Engineered swaps, lending, limit orders, and advanced strategy execution from text-based user intent.</li>
+          <li>Built responsive Next.js + Tailwind frontend with live transaction previews and conversational workflows.</li>
+          <li>Created the <strong>Zyra SDK</strong> (npm package) for Sei dApps to embed natural language trading experiences.</li>
+          <li>Built a Python + SciPy optimization engine to model APR curves from multi-protocol on-chain data.</li>
+          <li>Implemented REST APIs for capital optimization, improving execution speed and platform reliability.</li>
+        </ul>
+      </article>
+
+      <article class="card timeline">
+        <div class="timeline-top">
+          <h3>Software Engineering Intern · Sperax</h3>
+          <p>May 2024 - Apr 2025</p>
+        </div>
+        <ul>
+          <li>Contributed to Sperax USDs, analytics modules, swap routing logic, and early DEX integrations.</li>
+          <li>Built and tested JavaScript modules and frontend integrations for Sperax DEX.</li>
+          <li>Designed optimal asset conversion routes through 1inch and ParaSwap for better liquidity efficiency.</li>
+          <li>Published technical documentation and analytics reports to improve strategy visibility and usability.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects & Recognition</h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Order Execution Engine with DEX Routing</h3>
+          <p class="muted">Trading Infrastructure</p>
+          <p>
+            Backend simulation engine for high-throughput DEX order execution with async routing, real-time updates,
+            and persistent audit history.
+          </p>
+          <ul>
+            <li>Decoupled architecture with Fastify API gateway, Redis + BullMQ queue, and dedicated worker process.</li>
+            <li>Simulated quote fetching from Raydium/Meteora and routed orders to best-price venue automatically.</li>
+            <li>Processed up to 10 orders in parallel with resilient retries (exponential backoff, 3 attempts).</li>
+            <li>Published per-order status streams via Redis Pub/Sub and WebSockets.</li>
+            <li>Persisted final order status, pricing, hash, and errors in PostgreSQL for record-keeping.</li>
+            <li>Stack: Node.js, TypeScript, Fastify, BullMQ, Redis, PostgreSQL, HTML, vanilla JavaScript.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Image Captioning with Transformer</h3>
+          <p class="muted">Deep Learning / Computer Vision</p>
+          <p>
+            Transformer-based image captioning system that generates natural-language descriptions from images using
+            a CNN encoder and Transformer decoder.
+          </p>
+          <ul>
+            <li>Pretrained CNN backbone (ResNet family) for visual feature extraction.</li>
+            <li>Decoder with positional encoding, masked self-attention, and teacher-forced training.</li>
+            <li>Cross-entropy optimization and BLEU-based evaluation pipeline.</li>
+            <li>Supports greedy decoding and beam-search inference paths.</li>
+            <li>Notebook-driven experimentation for hyperparameter tuning and sample visualization.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>SkyPath - Flight Connection Search Engine</h3>
+          <p class="muted">Full-Stack Search Prototype</p>
+          <p>
+            Flight itinerary engine that returns valid direct/1-stop/2-stop routes with timezone-aware duration and
+            realistic airline layover constraints.
+          </p>
+          <ul>
+            <li>Backend loads flight graph, enforces domestic/international layover rules, and exposes REST APIs.</li>
+            <li>DFS traversal enumerates valid itineraries up to 3 segments, then sorts by total duration.</li>
+            <li>UTC-normalized time calculations handle overnight and date-line crossing routes.</li>
+            <li>Frontend includes IATA typeahead inputs, validation, loading states, and graceful error/empty states.</li>
+            <li>Dockerized backend + frontend for reproducible setup and challenge-grade portability.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Sei AI Accelathon - Zyra AI</h3>
+          <p class="muted">Honorable Mention · DeFi & Payments Track</p>
+          <p>
+            Built and presented conversational DeFi transaction workflows; recognized among 187 global teams for UX
+            and execution quality.
+          </p>
+          <ul>
+            <li>Won Honorable Mention and $2,500 prize.</li>
+            <li>Demonstrated natural-language on-chain actions with reliable execution flows.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Toolkit</p>
+        <h2>Skills</h2>
+      </div>
+
+      <div class="skills-layout">
+        <article class="card">
+          <h3>Languages</h3>
+          <p>C, C++, Python, SQL, JavaScript, TypeScript</p>
+        </article>
+        <article class="card">
+          <h3>Frameworks & Platforms</h3>
+          <p>Node.js, React.js, Next.js, Tailwind, REST APIs, AWS EC2, AWS Lambda</p>
+        </article>
+        <article class="card">
+          <h3>Data & Tooling</h3>
+          <p>MySQL, MongoDB, PostgreSQL, GitHub, Postman, BullMQ, LangGraph, VS Code</p>
+        </article>
+        <article class="card">
+          <h3>Core Strengths</h3>
+          <p>Backend architecture, on-chain systems, optimization engines, OOP, DBMS, NoSQL</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Education & Achievements</p>
+        <h2>Academic Highlights</h2>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Education</h3>
+          <ul>
+            <li><strong>IIT Kharagpur</strong> - Bachelors in Mathematics and Computing (CGPA: 8.80, 2025)</li>
+            <li><strong>Hill Top School, Jamshedpur</strong> - Senior Secondary (98.00%, 2021)</li>
+            <li><strong>Hill Top School, Jamshedpur</strong> - Matriculation (99.00%, 2019)</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Achievements</h3>
+          <ul>
+            <li>99.61 percentile in JEE Mains 2021 and AIR 2264 in JEE Advanced 2021.</li>
+            <li>Global Rank 53 among 11k+ participants in CodeChef November Long Challenge.</li>
+            <li>Solved 450+ LeetCode problems including 250 medium and 85 hard.</li>
+            <li>Secured 65th rank among 1,800+ first-year IIT Kharagpur students (9.45 GPA).</li>
+            <li>Led team to 35th rank among 1000+ teams in Mathemania (IIT Kanpur).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s Build Something Useful</h2>
+      </div>
+
+      <article class="card contact-card">
+        <p>Open to software engineering roles and collaborations in AI, blockchain infrastructure, and backend systems.</p>
+        <div class="contact-links">
+          <a href="mailto:adityayraj04@gmail.com">adityayraj04@gmail.com</a>
+          <a href="tel:+917781008884">+91 77810 08884</a>
+          <a href="https://github.com/aditya-423" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/aditya-yash-raj-52561022a" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Last resume update referenced: October 23, 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
